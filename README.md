@@ -5,6 +5,7 @@ List of NoCodes tool.
 https://zapier.com/  
 https://www.integromat.com/en/  
 https://ifttt.com/  
+https://revenuescout.ai/connectors/google-sheets  
 
 ## Intergrations big players
 https://flow.microsoft.com/en-us/  
