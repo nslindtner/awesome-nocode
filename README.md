@@ -6,6 +6,7 @@ https://zapier.com/
 https://www.integromat.com/en/  
 https://ifttt.com/  
 https://nyria.io/  
+https://addons.greatwork.company/forms-notify/  
 
 ## Intergrations big players
 https://flow.microsoft.com/en-us/  
