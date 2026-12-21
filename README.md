@@ -7,6 +7,7 @@ https://www.integromat.com/en/
 https://ifttt.com/  
 https://nyria.io/  
 https://agents.needmomentum.com/ai-managed-agents/  
+https://addons.greatwork.company/forms-notify/  
 
 ## Intergrations big players
 https://flow.microsoft.com/en-us/  
