@@ -27,6 +27,7 @@ https://xlinesoft.com/phprunner/index.htm
 https://everyapp.pro/app-builder  
 https://kliv.dev/  
 https://greta.sh/  
+https://krut.ai/  
 
 ## Websites
 https://webflow.com/  
