@@ -59,6 +59,7 @@ https://newly.app/
 ## Online Tables
 https://baserow.io/  
 https://www.cloudternal.com/cloudternal  
+https://sajel.om/  
 https://www.stitchiq.com/   
 
 
