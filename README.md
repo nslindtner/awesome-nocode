@@ -44,6 +44,7 @@ https://ginta.app/
 https://www.genaya.com/products/websites  
 https://tryinstantsite.com/  
 https://aibio.site/  
+https://plandalf.com/ (checkouts for a website you already have)  
 
 
 ## Industry verticals
