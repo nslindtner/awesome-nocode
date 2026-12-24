@@ -43,6 +43,10 @@ https://www.freshstore.com/
 https://ginta.app/  
 https://www.genaya.com/products/websites  
 https://tryinstantsite.com/  
+https://aibio.site/  
+
+
+## Industry verticals
 https://realtorsmatch.com/websites  
 
 
